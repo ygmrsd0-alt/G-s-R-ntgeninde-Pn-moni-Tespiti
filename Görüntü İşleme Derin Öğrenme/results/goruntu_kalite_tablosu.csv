@@ -1,0 +1,5 @@
+﻿Yöntem,Ort_Parlaklık,Kontrast_Std,Entropi
+Orijinal,120.872,56.354,7.33
+HE,123.682,75.981,7.194
+CLAHE,130.048,61.173,7.593
+Germe,148.728,73.827,7.216
