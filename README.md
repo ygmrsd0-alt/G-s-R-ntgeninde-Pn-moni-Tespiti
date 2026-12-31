@@ -5,3 +5,6 @@
   kodda 19. satırda veri seti bağlanılabilir veya indirilen veri setinin bilgisayardaki konumu girilebilir.
   dosyadaki "result" klasöründe program çalıştıktan sonra oluşan çıktılar yer almaktadır. 
   pdf dosyasında ise çıktıların yorumu bulunmaktadır. 
+
+  ## Katkıda Bulunanlar
+- [Ruveyda Deniz](https://github.com/ruveyda-deniz)
