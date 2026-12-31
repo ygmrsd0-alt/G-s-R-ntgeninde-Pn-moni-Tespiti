@@ -8,3 +8,4 @@
 
   ## Katkıda Bulunanlar
 - [Ruveyda Deniz](https://github.com/ruveyda-deniz)
+- [Birgül Güngör](https://github.com/BrglGngr1056)
